@@ -1,0 +1,37 @@
+﻿# Environment and secrets
+.env
+.env.*
+!.env.example
+
+# Private configuration
+config/mail.php
+config/secrets.php
+/config/database.php
+
+# Dependencies
+/vendor/
+
+# Database exports and backups
+*.sql
+*.sql.zip
+*.bak
+*.backup
+
+# Logs
+*.log
+error_log
+
+# Temporary files
+*.tmp
+*.temp
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+.vscode/
+
+# Local test files
+test.php
+
+# Accidental file
+tem.IO*
